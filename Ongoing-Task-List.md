@@ -9,3 +9,9 @@ Wade
 Sinjihn
 
 1. login.js/html
+2. settings.json
+3. routing 
+
+General
+
+1. Mongolabs
